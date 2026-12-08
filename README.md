@@ -215,6 +215,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [visual-storyteller](./plugins/visual-storyteller)
 - [whimsy-injector](./plugins/whimsy-injector)
 - [claude-bionify](./plugins/claude-bionify)
+- [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) - MIT-licensed agent skills for building, inspecting, and debugging browser-based Three.js apps, GLB viewers, and 3D asset workflows with Mint MCP (`https://mcp.mint.gg/mcp`).
 
 ### Development Engineering
 - [claude-sounds](https://github.com/culminationAI/claude-sounds)
