@@ -208,6 +208,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [journey-mapper](./plugins/journey-mapper)
 - [mobile-ux-optimizer](./plugins/mobile-ux-optimizer)
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition via `/genimage`. Uses `gemini-2.5-flash-image` (fast) and `gemini-3-pro-image-preview` (4K/search).
+- [mint](https://github.com/mintdotgg/mint-agent-skills) - Official Claude Code plugin and skills for [Mint](https://mint.gg/3d-mcp-server): generate and revise textured 3D GLB models from text or images via remote Streamable HTTP MCP and search 8,500+ free CC0 3D assets.
 - [onomastophes](./plugins/onomastophes)
 - [ui-designer](./plugins/ui-designer)
 - [ux](https://github.com/Laith0003/ux-skill)
